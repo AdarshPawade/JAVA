@@ -11,15 +11,9 @@ This repository serves as a structured reference and practice workspace for mast
 ---
 ## Learning References
 
-- Data Structures & Algorithms:[DSA Series by Love Babbar](## Learning References
 
-- **Data Structures & Algorithms:** [DSA Series by Love Babbar](https://youtube.com) (concepts and problem solutions implemented in Java)
-- **Pattern Printing:** [Pattern Playlist by ItsRutym](https://youtube.com/playlist?list=PLh_njhZ_MgInazcDWlX1RlpwIIYACSyIJ&si=YbEPhEuE87bYvx4u) (logic building and nested loop mastery)
-
----) (concepts and problem solutions implemented in Java)
-- **Pattern Printing:** [Pattern Playlist by ItsRutym](https://youtube.com) (logic building and nested loop mastery)
-
----
+- Data Structures & Algorithms: [DSA Series by Love Babbar](https://youtube.com) (concepts and problem solutions implemented in Java)
+- Patterns of dsa : [Pattern Playlist by ItsRutym](https://youtube.com/playlist?list=PLh_njhZ_MgInazcDWlX1RlpwIIYACSyIJ&si=YbEPhEuE87bYvx4u) 
 
 ## Topics Covered
 
