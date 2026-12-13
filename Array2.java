@@ -15,7 +15,6 @@ public class Sum2DArray {
                 sum += matrix[i][j];                     
             }
         }
-
         
         System.out.println("The sum of all elements in the 2D array is: " + sum);
     }
