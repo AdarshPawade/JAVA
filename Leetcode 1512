@@ -5,5 +5,5 @@ class Solution {
             ans += cnt[a]++;
         }
         return ans;
-    }
+   }
 }
