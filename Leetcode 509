@@ -1,0 +1,15 @@
+class Solution {
+    public int fib(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        int prv2 = 0;
+        int prv1 = 1;
+        for (int i = 2; i <= n; i++) {
+            int curr = prv1 + prv2;
+            prv2 = prv1;
+            prv1 = curr;
+        }
+        return prv1;
+    }
+}
